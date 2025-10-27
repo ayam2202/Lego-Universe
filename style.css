@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1350px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #222;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.3s, background 0.3s;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+nav {
+    background-color: #ffcf00;
+    padding: 10px 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img.LL {
+    width: 60px;
+    transition: transform 0.3s ease;
+}
+
+.logo img.LL:hover {
+    transform: scale(1.1);
+}
+
+nav ul li a {
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+nav ul li a:hover {
+    background-color: #d11013;
+    color: white;
+}
+section {width: 100%; height: 100%; text-align: center;}
+
+.LL {
+	width: 20px;
+	height: auto; 
+	margin-top: 2px; 
+	margin-bottom: 2px; 
+	margin-left: 5px;
+}
+.bg-yellow {
+	background-color: #F2CD37;
+}
+.flex{
+	display: flex; 
+	justify-content: space-between;
+}
+.number1 {
+	background-image: url(LoadingScreen-4.jpg); 
+	background-size: cover; 
+	background-attachment: fixed;
+}
+.border {
+	width: 100%;
+	height: 1080;
+}
+
+.features {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #222;
+}
+
+.features h2 {
+    font-size: 2rem;
+    color: #d11013;
+    margin-bottom: 25px;
+}
+
+.feature-boxes-characters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0px auto;
+}
+
+.legocharac {
+	height: auto; 
+	width: 300px
+
+}
+
+.feature {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+    padding: 40px 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+    z-index: 0;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}  
+
+.feature::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 0;
+}
+
+.feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 1;
+}
+
+.feature:hover::before,
+.feature:hover::after {
+  opacity: 1;
+}
+
+.feature h3,
+.feature p {
+  position: relative;
+  z-index: 2;
+  color: #222;
+  transition: color 0.5s ease;
+}
+
+.feature:hover h3,
+.feature:hover p {
+  color: #fff;
+}
+
+.feature.movie::before {
+  background-image: url("Lego-Movie.webp");
+}
+
+.feature.games::before {
+  background-image: url("Lego-SW.jpg");
+}
+
+.feature.build::before {
+  background-image: url("Lego-Mer.webp");
+}
+
+@media (max-width: 768px) {
+  .feature {
+    padding: 30px 15px;
+  }
+  .features h2 {
+    font-size: 1.8rem;
+  }
+}
+
+footer {
+      background-color: #222;
+      color: #eee;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 0.9rem;
+    }
+
+footer a {
+      color: #ffcf00;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+footer a:hover {
+      color: #d11013;
+    }
